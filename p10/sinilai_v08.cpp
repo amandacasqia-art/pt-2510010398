@@ -237,7 +237,6 @@ void cetakSebaran(int a, int b, int c, int d, int e) {
 
 // ---------- Fungsi baru v0.8 ----------
 
-// TODO 1: jumlahkan nilai_akhir[0] sampai nilai_akhir[jumlah - 1], kembalikan rata-ratanya.
 double rerataKelas(const double nilai_akhir[], int jumlah) {
     if (jumlah <= 0) return 0;
 
@@ -253,7 +252,6 @@ double rerataKelas(const double nilai_akhir[], int jumlah) {
 }
 
 
-// TODO 2: hitung berapa kotak yang nilainya >= 60.
 int hitungLulus(const double nilai_akhir[], int jumlah) {
     int totalLulus = 0;
 
@@ -266,8 +264,7 @@ int hitungLulus(const double nilai_akhir[], int jumlah) {
     return totalLulus;
 }
 
-// TODO 3: kembalikan indeks nilai tertinggi di antara kotak mulai sampai jumlah - 1
-// (pola indeksTertinggi di urutkan.cpp). Nilai sama: pilih yang lebih dulu, seperti v0.7.
+
 int indeksTertinggi(const double nilai_akhir[], int mulai, int jumlah) {
     int terbaik = mulai;
 
@@ -293,9 +290,7 @@ void tukarTeks(string& a, string& b) {
     b = sementara;
 }
 
-// TODO 4: selection sort menurun (pola urutkanMenurun di urutkan.cpp). Ingat: ada EMPAT larik
-// sejajar yang harus ditukar bersama (nilai_akhir dengan tukarAngka; nama, npm, huruf dengan
-// tukarTeks).
+
 void urutkanMenurun(string nama[], string npm[], double nilai_akhir[], string huruf[], int jumlah) {
     int i = 0;
 
@@ -319,39 +314,21 @@ void urutkanMenurun(string nama[], string npm[], double nilai_akhir[], string hu
     }
 }
 
-// TODO 5: cetak judul "=== Peringkat Kelas ===" (didahului baris kosong), lalu satu baris per
-// mahasiswa: nomor urut rata kanan lebar 2, titik, NPM, nama rata kiri lebar 20, nilai rata kanan
-// lebar 7, huruf.
+
 void cetakPeringkat(const string nama[], const string npm[], const double nilai_akhir[], const string huruf[], int jumlah) {
     cout << "\n=== Peringkat Kelas ===\n";
 
     for (int i = 0; i < jumlah; i++) {
-        cout << i + 1 << ". "
-             << npm[i] << "  "
-             << nama[i] << "  "
-             << fixed << setprecision(2) << nilai_akhir[i] << "  "
-             << huruf[i] << endl;
+        cout << right << setw(2) << i + 1 << ". "
+             << npm[i] << " "
+             << left << setw(20) << nama[i]
+             << right << setw(7) << nilai_akhir[i]
+             << " " << huruf[i] << "\n";
     }
 }
 
-// TODO 6: untuk setiap kotak, panggil perbaruiPenghitung(huruf[i][0], a, b, c, d, e)
-// supaya lima penghitung milik main bertambah.
 void hitungSebaran(const string huruf[], int jumlah, int& a, int& b, int& c, int& d, int& e) {
-    a = 0;
-    b = 0;
-    c = 0;
-    d = 0;
-    e = 0;
-
-    int i = 0;
-    while (i < jumlah) {
-        switch (huruf[i][0]) {
-            case 'A': a++; break;
-            case 'B': b++; break;
-            case 'C': c++; break;
-            case 'D': d++; break;
-            case 'E': e++; break;
-        }
-        i++;
+    for (int i = 0; i < jumlah; i++) {
+        perbaruiPenghitung(huruf[i][0], a, b, c, d, e);
     }
 }
