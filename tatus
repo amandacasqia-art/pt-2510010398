@@ -1,0 +1,22 @@
+[1mdiff --cc p06/README.md[m
+[1mindex 281cd4a,7211225..0000000[m
+[1m--- a/p06/README.md[m
+[1m+++ b/p06/README.md[m
+[36m@@@ -48,7 -48,8 +48,15 @@@[m [mFolder `p06` di repository `pt-NPM` ber[m
+  [m
+  ## Deklarasi AI[m
+  [m
+[32m++<<<<<<< HEAD[m
+[32m +Tuliskan AI yang digunakan, prompt, dan umpan balik AI[m
+[32m +AI yang di gunakan : Gemini[m
+[32m +Prompt : Bagaimana dengan code yang sudah saya masukkan, apakah sudah sesuai dengan perintah soal?[m
+[31m- Umpan balik AI : Berdasarkan gambar kode yang Anda berikan, kode C++ untuk sinilai_v05.cpp sudah sangat baik, rapi, dan sesuai dengan instruksi  serta seluruh poin TODO yang diminta dalam modul praktikum.[m
+[32m++Umpan balik AI : Berdasarkan gambar kode yang Anda berikan, kode C++ untuk sinilai_v05.cpp sudah sangat baik, rapi, dan sesuai dengan instruksi  serta seluruh poin TODO yang diminta dalam modul praktikum.[m
+[32m++=======[m
+[32m+ Deklarasi AI[m
+[32m+ [m
+[32m+ AI yang digunakan: Gemini[m
+[32m+ Prompt: Apakah kode program yang telah saya buat sudah sesuai dengan instruksi dan ketentuan pada soal praktikum?[m
+[31m -Umpan balik AI: Berdasarkan pemeriksaan kode yang diberikan, program C++ "sinilai_v05.cpp" telah tersusun dengan baik dan sesuai dengan instruksi serta poin-poin TODO yang terdapat dalam modul praktikum.[m
+[32m++Umpan balik AI: Berdasarkan pemeriksaan kode yang diberikan, program C++ "sinilai_v05.cpp" telah tersusun dengan baik dan sesuai dengan instruksi serta poin-poin TODO yang terdapat dalam modul praktikum.[m
+[32m++>>>>>>> 2e3923386f3e27a208dea46e8eaf7604967935e6[m
