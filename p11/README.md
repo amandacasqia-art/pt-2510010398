@@ -1,1 +1,2 @@
-## Deklarasi AI
+## Deklarasi 
+tidak memakai ai
