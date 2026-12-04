@@ -56,3 +56,8 @@ Prompt 2: Apakah kode program yang telah saya buat sudah sesuai dengan instruksi
 
 Umpan balik AI:
 Berdasarkan pemeriksaan kode yang diberikan, program C++ sinilai_v05.cpp sudah tersusun dengan baik, rapi, dan sesuai dengan instruksi serta seluruh poin TODO yang diminta dalam modul praktikum.
+Deklarasi AI
+
+AI yang digunakan: Gemini
+Prompt: Apakah kode program yang telah saya buat sudah sesuai dengan instruksi dan ketentuan pada soal praktikum?
+Umpan balik AI: Berdasarkan pemeriksaan kode yang diberikan, program C++ "sinilai_v05.cpp" telah tersusun dengan baik dan sesuai dengan instruksi serta poin-poin TODO yang terdapat dalam modul praktikum.
