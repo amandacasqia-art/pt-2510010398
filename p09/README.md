@@ -39,6 +39,13 @@ Folder `p09` di repository `pt-NPM` berisi `sinilai_v07.cpp`. Lihat Modul Pertem
 
 ## Deklarasi AI
 
+AI yang digunakan dalam pengerjaan ini adalah : GPT.
+Prompt: Apakah program yang dihasilkan sudah berjalan dengan baik dan sesuai dengan instruksi serta ketentuan soal?
+Umpan Balik AI: Program berhasil dibuat dan dijalankan tanpa kendala. File contoh dapat dibaca dengan baik, dan laporan kelas berhasil ditampilkan. Selanjutnya, perlu dilakukan pengecekan kembali pada format data yang tidak diterima agar seluruh data mahasiswa dapat terbaca dan ditampilkan secara tepat.
+AI yang digunakan dalam pengerjaan ini adalah : Gemini.
+Prompt:apakah codingan diatas sudah benar, dan tidak ada kekurangan?
+Umpan Balik AI: Codingan SiNilai v0.7 secara keseluruhan sudah memiliki struktur yang baik dan sebagian besar fungsi sudah benar. Namun, masih ada beberapa bagian yang perlu diperbaiki, yaitu fungsi bacaNama() yang belum memiliki validasi dan perapian huruf kapital di awal kata, fungsi hurufMutu() yang perlu disesuaikan dengan ketentuan nilai v0.6, fungsi perbaruiPenghitung() yang perlu mengikuti penggunaan default e++, serta fungsi cetakSebaran() yang judulnya harus disesuaikan dengan instruksi. Selain itu, fungsi cetakBaris() sudah memiliki prototipe tetapi belum memiliki isi sehingga dapat menyebabkan error saat program dijalankan. Jadi, codingan ini belum sepenuhnya benar dan masih perlu dilengkapi agar seluruh fungsi berjalan dengan baik serta hasilnya sama persis dengan SiNilai v0.6.
+
 AI yang digunakan dalam pengerjaan ini adalah : Gemini.
 Prompt:apakah codingan diatas sudah benar, dan tidak ada kekurangan?
 Umpan Balik AI: Codingan SiNilai v0.7 secara keseluruhan sudah memiliki struktur yang baik dan sebagian besar fungsi sudah benar. Namun, masih ada beberapa bagian yang perlu diperbaiki, yaitu fungsi bacaNama() yang belum memiliki validasi dan perapian huruf kapital di awal kata, fungsi hurufMutu() yang perlu disesuaikan dengan ketentuan nilai v0.6, fungsi perbaruiPenghitung() yang perlu mengikuti penggunaan default e++, serta fungsi cetakSebaran() yang judulnya harus disesuaikan dengan instruksi. Selain itu, fungsi cetakBaris() sudah memiliki prototipe tetapi belum memiliki isi sehingga dapat menyebabkan error saat program dijalankan. Jadi, codingan ini belum sepenuhnya benar dan masih perlu dilengkapi agar seluruh fungsi berjalan dengan baik serta hasilnya sama persis dengan SiNilai v0.6.

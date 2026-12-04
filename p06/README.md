@@ -48,6 +48,14 @@ Folder `p06` di repository `pt-NPM` berisi `sinilai_v05.cpp`. Lihat Modul Pertem
 
 ## Deklarasi AI
 
+AI yang digunakan: Gemini
+
+Prompt 1: Bagaimana dengan code yang sudah saya masukkan, apakah sudah sesuai dengan perintah soal?
+
+Prompt 2: Apakah kode program yang telah saya buat sudah sesuai dengan instruksi dan ketentuan pada soal praktikum?
+
+Umpan balik AI:
+Berdasarkan pemeriksaan kode yang diberikan, program C++ sinilai_v05.cpp sudah tersusun dengan baik, rapi, dan sesuai dengan instruksi serta seluruh poin TODO yang diminta dalam modul praktikum.
 Deklarasi AI
 
 AI yang digunakan: Gemini
