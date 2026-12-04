@@ -1,2 +1,0 @@
-## Deklarasi 
-tidak memakai ai
