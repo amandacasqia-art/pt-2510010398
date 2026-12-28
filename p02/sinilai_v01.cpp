@@ -9,15 +9,13 @@ using namespace std;
 int main() {
     string nama;
     string npm;
-    string kelas;
-    string prodi;
     // TODO 1: deklarasikan variabel untuk nama dan NPM.
     //         Nama bisa lebih dari satu kata. NPM adalah deretan angka yang tidak pernah
     //         dihitung, dan bisa diawali 0, jadi pikirkan tipe yang tepat.
 
     // TODO 2: deklarasikan empat variabel nilai: kehadiran, mingguan, uts, uas.
     //         Nilai bisa berisi pecahan seperti 85.5.
-    double kehadiran, mingguan, uts, uas;
+    double kehadiran = 0, mingguan = 0, uts = 0, uas = 0;
 
     cout << "=== SiNilai v0.1 ===\n";
     cout << "Nama      : ";
@@ -27,14 +25,6 @@ int main() {
     cout << "NPM       : ";
     getline(cin, npm);
     // TODO 4: baca NPM.
-
-    cout << "Kelas     : ";
-    getline(cin, kelas);
-    // TODO 5: baca kelas.
-
-    cout << "Prodi     : ";
-    getline(cin, prodi);
-    // TODO 6: baca prodi.
 
     cout << "Kehadiran : ";
     cin >> kehadiran;
@@ -53,10 +43,8 @@ int main() {
 
     cout << "Nama       : " << nama << "\n";
     cout << "NPM        : " << npm << "\n";
-    cout << "Kelas      : " << kelas << "\n";
-    cout << "Prodi      : " << prodi << "\n";
     cout << "Kehadiran  : " << kehadiran << "\n";
-    cout << "Minggu     : " << mingguan << "\n";
+    cout << "Mingguan   : " << mingguan << "\n";
     cout << "UTS        : " << uts << "\n";
     cout << "UAS        : " << uas << "\n";
     // TODO 8: tampilkan semua data yang tadi dibaca, satu baris per data, rata seperti prompt.
