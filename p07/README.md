@@ -46,8 +46,6 @@ Folder `p07` di repository `pt-NPM` berisi `sinilai_v06.cpp`. Lihat Modul Pertem
 
 ## Deklarasi AI
 
-AI yang digunakan: ChatGPT (GPT)
+AI yang digunakan: Claude
 
-Saya memanfaatkan ChatGPT sebagai pendukung dalam memahami dan menyelesaikan tugas pemrograman SiNilai v0.6, pada bagian kode yang perlu dilengkapi. AI membantu memberikan penjelasan serta masukan terkait penggunaan perulangan dan penyusunan kode dalam bahasa C++.
-
-ketika ada saran yang diberikan GPT saya pelajari dan sesuaikan kembali dengan petunjuk modul praktikum. Saya juga melakukan pengecekan serta pengujian program untuk memastikan kode berjalan dengan benar. Dengan demikian, AI hanya digunakan sebagai pendukung pembelajaran, sedangkan pemeriksaan dan penyelesaian akhir tetap saya lakukan sendiri.
+saya meminta claude untuk membantu saya memeriksa apakah pekerjaan saya sudah sesuai, dan meminta nya untuk memberi pemahaman yang bisa saya pahami untuk mengerjakan sampai meng commit sesuai instruksi, tidak langsung di beri umpan balik ke jawaban.
