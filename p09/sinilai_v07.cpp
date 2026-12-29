@@ -244,6 +244,7 @@ void perbaruiPenghitung(char awal, int& a, int& b, int& c, int& d, int& e) {
             break;
     }
 }
+
 // TODO 6: pindahkan perulangan bersarang sebaran huruf v0.6 ke sini, termasuk baris judul "Sebaran huruf mutu:".
 //         Perhatikan a sampai e di sini pass by value: fungsi ini hanya membaca, tidak mengubah.
 void cetakSebaran(int a, int b, int c, int d, int e) {
